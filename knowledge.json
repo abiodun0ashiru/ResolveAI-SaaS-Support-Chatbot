@@ -1,0 +1,7 @@
+[
+{"title":"Reset your password","keywords":"login sign in password reset locked access account","answer":"Select Forgot password on the sign-in page, enter your registered email, and follow the reset link. Check spam if the message does not arrive. Never share your password."},
+{"title":"MFA troubleshooting","keywords":"mfa authentication authenticator code verification 2fa","answer":"Check that your authenticator device time is automatic. Try a saved recovery code if available. Contact support if you cannot verify your identity."},
+{"title":"Manage your subscription","keywords":"billing subscription plan invoice upgrade cancel","answer":"Workspace owners can open Settings > Billing to view invoices and manage their subscription. Contact support for disputed charges."},
+{"title":"Invite team members","keywords":"invite team members users workspace permissions role","answer":"Workspace administrators can open Settings > Members, choose Invite, enter the colleague's email and assign the minimum necessary role."},
+{"title":"API troubleshooting","keywords":"api error 401 429 rate limit integration request","answer":"For HTTP 401, verify that your credential is valid without sharing it. For 429, reduce request frequency and use exponential backoff."}
+]
